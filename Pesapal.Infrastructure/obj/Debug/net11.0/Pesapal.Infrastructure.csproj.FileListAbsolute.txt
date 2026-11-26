@@ -1,0 +1,12 @@
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\bin\Debug\net11.0\Pesapal.Infrastructure.deps.json
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\bin\Debug\net11.0\Pesapal.Infrastructure.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\bin\Debug\net11.0\Pesapal.Infrastructure.pdb
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.AssemblyInfo.cs
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\refint\Pesapal.Infrastructure.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal.Infrastructure.pdb
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\ref\Pesapal.Infrastructure.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Infrastructure\obj\Debug\net11.0\Pesapal..AB9EFD6B.Up2Date

@@ -1,0 +1,12 @@
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\bin\Debug\net11.0\Pesapal.Domain.deps.json
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\bin\Debug\net11.0\Pesapal.Domain.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\bin\Debug\net11.0\Pesapal.Domain.pdb
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.AssemblyInfoInputs.cache
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.AssemblyInfo.cs
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.csproj.CoreCompileInputs.cache
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\refint\Pesapal.Domain.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal.Domain.pdb
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\ref\Pesapal.Domain.dll
+C:\Users\BezylMophat\RiderProjects\pesapal\Pesapal.Domain\obj\Debug\net11.0\Pesapal..D81419CE.Up2Date

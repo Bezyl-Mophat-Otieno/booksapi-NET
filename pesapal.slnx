@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Pesapal.Api/Pesapal.Api.csproj" />
+    <Project Path="Pesapal.Application/Pesapal.Application.csproj" />
+    <Project Path="Pesapal.Domain/Pesapal.Domain.csproj" />
+    <Project Path="Pesapal.Infrastructure/Pesapal.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "x8E++kb36tw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BezylMophat\\RiderProjects\\pesapal\\Pesapal.Api\\Pesapal.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BezylMophat\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\BezylMophat\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
