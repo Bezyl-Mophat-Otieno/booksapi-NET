@@ -15,13 +15,13 @@ public class PaymentOrder
     public DateTime CreatedAt { get; private set; }
     public DateTime? UpdatedAt { get; private set; }
 
-    private Dictionary<string, List<string>> _paymentStatusTransitions =
-        new Dictionary<string, List<string>>
+    private Dictionary<PaymentStatusEnum, List<PaymentStatusEnum>> _paymentStatusTransitions =
+        new Dictionary<PaymentStatusEnum, List<PaymentStatusEnum>>
         {
-            { "Created",  new List<string> { "Pending" } },
-            { "Pending",  new List<string> { "Completed", "Failed" } },
-            { "Completed", new List<string> { "Reversed" } },
-            { "Failed",   new List<string>() } // empty list
+            { PaymentStatusEnum.Created,  new List<PaymentStatusEnum> { PaymentStatusEnum.Pending } },
+            { PaymentStatusEnum.Pending,  new List<PaymentStatusEnum> { PaymentStatusEnum.Completed, PaymentStatusEnum.Failed } },
+            { PaymentStatusEnum.Completed, new List<PaymentStatusEnum> { PaymentStatusEnum.Reversed } },
+            { PaymentStatusEnum.Failed,   new List<PaymentStatusEnum>() } 
         };
     private PaymentOrder(Guid merchantReferenceId, string currencyCode,decimal amountBilled, string paymentDescription)
     {
@@ -43,6 +43,12 @@ public class PaymentOrder
 
     public  void MarkSubmitted(string orderTrackingId, string redirectUrl )
     {
+        var nextPaymentStatus = PaymentStatusEnum.Pending;
+
+        if (!IsValidPaymentStatusTransition(nextPaymentStatus))
+        {
+            throw new ArgumentException("Invalid payment status transition.");
+        }
         OrderTrackingId = orderTrackingId;
         RedirectUrl = redirectUrl;
         PaymentStatus = PaymentStatusEnum.Pending;
@@ -51,11 +57,16 @@ public class PaymentOrder
     
     public void MarkCompleted(decimal amountPaid, string currencyCode )
     {
+        var nextPaymentStatus = PaymentStatusEnum.Completed;
+        if (!IsValidPaymentStatusTransition(nextPaymentStatus))
+        {
+            throw new ArgumentException("Invalid payment status transition.");
+        }
         var now = DateTime.UtcNow;
         var moneyPaid = Money.Create(amountPaid, currencyCode);
         
         AmountPaid = moneyPaid;
-        PaymentStatus = PaymentStatusEnum.Completed;
+        PaymentStatus = nextPaymentStatus;
         OrderStatusEnum = (moneyPaid == AmountBilled) ? 
             OrderStatusEnum.FullyPaid : 
             moneyPaid > AmountBilled ? OrderStatusEnum.OverPaid : OrderStatusEnum.PartiallyPaid ;
@@ -64,8 +75,19 @@ public class PaymentOrder
     }
     public void MarkFailed()
     {
-        PaymentStatus = PaymentStatusEnum.Failed;
+        var nextPaymentStatus = PaymentStatusEnum.Failed;
+        if (!IsValidPaymentStatusTransition(nextPaymentStatus))
+        {
+            throw new ArgumentException("Invalid payment status transition.");
+        }
+        PaymentStatus = nextPaymentStatus;
         OrderStatusEnum = OrderStatusEnum.NotPaid;
         UpdatedAt = DateTime.UtcNow;
+    }
+    private bool IsValidPaymentStatusTransition(PaymentStatusEnum nextPaymentStatus)
+    {
+        var allowedTransitions = _paymentStatusTransitions[nextPaymentStatus];
+        
+        return allowedTransitions.Contains(nextPaymentStatus);
     }
 }
